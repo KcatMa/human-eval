@@ -141,7 +141,8 @@ def main() -> int:
     if len(pick) < 10:
         print(f"\n⚠️ only {len(pick)} in band — widen --band before freezing.")
 
-    print("\n(若分布合理,下一步把 pick 写进 hard10_selection.md + 6 个 config)")
+    print("\n(if the distribution looks reasonable: freeze the pick into "
+          "hard10_selection.md + the 6 configs)")
     return 0
 
 

@@ -91,7 +91,7 @@ def write_results_index() -> Path:
         rows.append(json.loads(sjson.read_text()))
 
     lines = ["# RESULTS — HumanEval(+) FVK arms", "",
-             "| run | dataset | model | arm | pass@1 | solved/任务 | contam |",
+             "| run | dataset | model | arm | pass@1 | solved/tasks | contam |",
              "|---|---|---|---|---|---|---|"]
     for r in rows:
         p1 = r["pass_at_k"].get("pass@1")
