@@ -1,0 +1,33 @@
+{
+  "run_id": "hard10-ds-baseline__20260612-120828",
+  "arm": "baseline",
+  "run_name": "hard10-ds-baseline",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "model_label": "deepseek-deepseek-v4-pro__baseline",
+  "dataset": "humaneval-plus",
+  "task_ids": [
+    "HumanEval/47",
+    "HumanEval/59",
+    "HumanEval/81",
+    "HumanEval/86",
+    "HumanEval/102",
+    "HumanEval/116",
+    "HumanEval/124",
+    "HumanEval/127",
+    "HumanEval/130",
+    "HumanEval/163"
+  ],
+  "n_samples": 10,
+  "max_turns": 40,
+  "session_timeout_s": 600,
+  "template": "prompts/agentic/baseline.md",
+  "template_sha256": "82071d9ecdd82b3b35e464168da79e6956bc04c421395fefa5567ddb28939678",
+  "disallowed_tools": "WebSearch,WebFetch,Skill",
+  "cc_version": "2.1.170 (Claude Code)",
+  "sealed_home": "/Users/kcat/.cache/fvk-agent-home",
+  "started_at": "2026-06-12T12:08:28Z",
+  "finished_at": "2026-06-12T12:30:22Z",
+  "n_contaminated": 0,
+  "n_with_solution": 100
+}

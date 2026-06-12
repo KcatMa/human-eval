@@ -1,0 +1,29 @@
+run_name: hard10-ds-fvk-replicate
+tag: fvk-replicate
+
+dataset:
+  name: humaneval-plus
+  task_ids:
+    - HumanEval/47
+    - HumanEval/59
+    - HumanEval/81
+    - HumanEval/86
+    - HumanEval/102
+    - HumanEval/116
+    - HumanEval/124
+    - HumanEval/127
+    - HumanEval/130
+    - HumanEval/163
+
+model:
+  provider: deepseek
+  name: deepseek-v4-pro
+  max_turns: 60
+  session_timeout_s: 900
+
+inference:
+  n_samples: 10
+  max_workers: 4
+
+prompt:
+  template: prompts/agentic/fvk-replicate.md

@@ -1,0 +1,77 @@
+{
+  "run_id": "hard10-ds-fvk-replicate__20260612-131701",
+  "arm": "fvk-replicate",
+  "run_name": "hard10-ds-fvk-replicate",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "model_label": "deepseek-deepseek-v4-pro__fvk-replicate",
+  "dataset": "humaneval-plus",
+  "n_tasks": 10,
+  "n_samples": 10,
+  "pass_at_k": {
+    "pass@1": 0.96,
+    "pass@5": 1.0,
+    "pass@10": 1.0
+  },
+  "pass_at_k_v1": {
+    "pass@1": 0.8699999999999999,
+    "pass@5": 0.9976190476190476,
+    "pass@10": 1.0
+  },
+  "solved_any_count": 10,
+  "solved_any": [
+    "HumanEval/102",
+    "HumanEval/116",
+    "HumanEval/124",
+    "HumanEval/127",
+    "HumanEval/130",
+    "HumanEval/163",
+    "HumanEval/47",
+    "HumanEval/59",
+    "HumanEval/81",
+    "HumanEval/86"
+  ],
+  "n_contaminated": 4,
+  "per_task": {
+    "HumanEval/102": {
+      "c": 10,
+      "n": 10
+    },
+    "HumanEval/116": {
+      "c": 6,
+      "n": 10
+    },
+    "HumanEval/124": {
+      "c": 10,
+      "n": 10
+    },
+    "HumanEval/127": {
+      "c": 10,
+      "n": 10
+    },
+    "HumanEval/130": {
+      "c": 10,
+      "n": 10
+    },
+    "HumanEval/163": {
+      "c": 10,
+      "n": 10
+    },
+    "HumanEval/47": {
+      "c": 10,
+      "n": 10
+    },
+    "HumanEval/59": {
+      "c": 10,
+      "n": 10
+    },
+    "HumanEval/81": {
+      "c": 10,
+      "n": 10
+    },
+    "HumanEval/86": {
+      "c": 10,
+      "n": 10
+    }
+  }
+}
